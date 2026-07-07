@@ -28,3 +28,7 @@ Cloud
 - Learn networking basics
 - Learn container fundamentals
 - Create project documentation
+
+## Architecture Diagram
+
+![Architecture Diagram](architecture-diagram.png)
